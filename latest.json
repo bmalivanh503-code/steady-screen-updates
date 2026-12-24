@@ -1,7 +1,7 @@
 {
- "name": "0.8.1",
- "code": 9,
- "file": "SteadyScreen-0.8.1.apk",
- "sha256": "33e9cae215cbe6be654c8c61716e2da9c38585df08ff4d720409739897718860",
- "notes": "A small test to check that updating works."
+ "name": "0.9",
+ "code": 10,
+ "file": "SteadyScreen-0.9.apk",
+ "sha256": "455ecd68ab5940cc4261c67fec5a167e82fb070472663b5f7259e5e43e8b7d71",
+ "notes": "Hand control works like a mouse now: slow to aim, quick to cross the screen."
 }
