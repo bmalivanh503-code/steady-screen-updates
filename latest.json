@@ -1,7 +1,7 @@
 {
- "name": "0.14",
- "code": 15,
- "file": "SteadyScreen-0.14.apk",
- "sha256": "be4d34eb467493449706c068d116b25d420e3f8250ebd0e1e2135193b5ff0ac2",
- "notes": "Real video or photo backdrops, and hand control that works in dimmer rooms and tells you what it sees."
+ "name": "0.15",
+ "code": 16,
+ "file": "SteadyScreen-0.15.apk",
+ "sha256": "bd900964c67d6d99ed3e58321c404efdbdc1d3178ab56b96829ba767e6f4b088",
+ "notes": "Hand control tries several ways of finding your hand and keeps the one that works on your phone."
 }
