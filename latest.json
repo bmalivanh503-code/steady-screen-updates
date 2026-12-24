@@ -1,7 +1,7 @@
 {
- "name": "0.17",
- "code": 18,
- "file": "SteadyScreen-0.17.apk",
- "sha256": "844a19509de885bc805725c2cebc6b9757a3eebfc32cab7e1cf2565a3a0d8cbc",
- "notes": "Your own video backdrop loads properly now."
+ "name": "0.18",
+ "code": 19,
+ "file": "SteadyScreen-0.18.apk",
+ "sha256": "2b1ddcd7554c001609da2d6c1cf6449a51e2c382689dcb172d64d57e881d12f2",
+ "notes": "Swipes no longer pile up, the carousel stops at every icon, and your own video backdrop loads."
 }
