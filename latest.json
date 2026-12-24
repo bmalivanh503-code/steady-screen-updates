@@ -1,7 +1,7 @@
 {
- "name": "0.13",
- "code": 14,
- "file": "SteadyScreen-0.13.apk",
- "sha256": "40bfd2bc0e97964db74a668299b9fec79ca90409a482d422e8d946acc3b77204",
- "notes": "Backdrops (beach, Christmas, space, theater, mountains), next track, YouTube Music, darker lenses and voice commands."
+ "name": "0.14",
+ "code": 15,
+ "file": "SteadyScreen-0.14.apk",
+ "sha256": "be4d34eb467493449706c068d116b25d420e3f8250ebd0e1e2135193b5ff0ac2",
+ "notes": "Real video or photo backdrops, and hand control that works in dimmer rooms and tells you what it sees."
 }
