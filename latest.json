@@ -1,7 +1,7 @@
 {
- "name": "0.11",
- "code": 12,
- "file": "SteadyScreen-0.11.apk",
- "sha256": "4e059407a6517ec251bcd9bbaeaeaed5c055e23ce787474566c42f615c96c637",
- "notes": "Voice commands: hold still on the trackpad, then say full screen, pause, open YouTube and more."
+ "name": "0.12",
+ "code": 13,
+ "file": "SteadyScreen-0.12.apk",
+ "sha256": "f5799ad1d84cab9f2d3f91803bd1594bd0acbdb1335e65b919ac15e2ee07de57",
+ "notes": "Voice commands, app carousel, open-hand swipes, a web browser and up to 6 screens."
 }
