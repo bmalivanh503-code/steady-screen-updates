@@ -1,7 +1,7 @@
 {
- "name": "0.9",
- "code": 10,
- "file": "SteadyScreen-0.9.apk",
- "sha256": "455ecd68ab5940cc4261c67fec5a167e82fb070472663b5f7259e5e43e8b7d71",
- "notes": "Hand control works like a mouse now: slow to aim, quick to cross the screen."
+ "name": "0.10",
+ "code": 11,
+ "file": "SteadyScreen-0.10.apk",
+ "sha256": "6c8478a6a2b00c3a2e56b001ad9cdfea2ac34369a1e65325dd89c40732e4ef64",
+ "notes": "Swipe with an open hand, an app carousel on every screen, a web browser, and up to 6 screens."
 }
