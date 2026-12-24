@@ -1,7 +1,7 @@
 {
- "name": "0.16",
- "code": 17,
- "file": "SteadyScreen-0.16.apk",
- "sha256": "1572c51ddceef4664d1ab0487e1ed5bff2b11b822781956f1510263a747df031",
- "notes": "Bringing your hand back no longer swipes the other way, and swipes need a clearer flick."
+ "name": "0.17",
+ "code": 18,
+ "file": "SteadyScreen-0.17.apk",
+ "sha256": "844a19509de885bc805725c2cebc6b9757a3eebfc32cab7e1cf2565a3a0d8cbc",
+ "notes": "Your own video backdrop loads properly now."
 }
